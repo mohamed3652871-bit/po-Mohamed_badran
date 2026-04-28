@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mohamed Ahmed - Flutter Developer Portfolio showcasing mobile apps, clean architecture expertise, and production-ready projects."
+    />
+    <title>Mohamed Ahmed | Flutter Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-aurora" aria-hidden="true"></div>
+    <header class="site-header" id="top">
+      <nav class="navbar container">
+        <a class="brand" href="#home">Mohamed Ahmed</a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-gradient" aria-hidden="true"></div>
+        <div class="container hero-content">
+          <div class="hero-text">
+            <p class="hero-intro">Hi, I am</p>
+            <h1>Mohamed Ahmed</h1>
+            <h2>Flutter Developer</h2>
+            <p class="typed-line">
+              <span id="typedText"></span><span class="cursor" aria-hidden="true">|</span>
+            </p>
+            <p class="hero-tagline">
+              I build high-quality, scalable mobile apps with clean architecture and
+              attention to detail.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary ripple" href="#" download>Download CV</a>
+              <a class="btn btn-secondary ripple" href="#projects">View Projects</a>
+            </div>
+          </div>
+          <div class="hero-avatar-wrap" data-parallax="0.03">
+            <div class="hero-avatar-ring"></div>
+            <img
+              src="assets/1.png"
+              alt="Mohamed Ahmed avatar"
+              class="hero-avatar"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="about">
+        <div class="container two-col">
+          <div class="glass-card image-card tilt-card">
+            <img
+              src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1000&q=80"
+              alt="Developer working"
+              class="about-image"
+            />
+          </div>
+          <article class="glass-card about-text">
+            <h3>About Me</h3>
+            <p>
+              I'm Mohamed Ahmed, a Flutter developer with 1 year of hands-on experience
+              and a bachelor's degree in Computer Science &amp; Physics from Zagazig
+              University. I build real apps using Dart, Flutter, and Figma, turning ideas
+              into functional products like e-commerce, news &amp; weather, and todo
+              applications. I follow Clean Architecture and MVVM patterns with Bloc for
+              state management, and I integrate REST APIs, Firebase, and Google Maps
+              seamlessly. What sets me apart is my obsession with small details and my
+              problem-solving mindset — I fix issues instead of avoiding them. Before
+              coding, I worked as a team lead outside tech, which gave me real leadership
+              and ownership skills that I bring to every project. My goal within the next
+              two years is to grow into a technical team lead role on a professional
+              project. I'm looking for a team where I can build reliable code, learn
+              constantly, and add real value.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="education">
+        <div class="container">
+          <h3 class="section-title">Education</h3>
+          <div class="card-grid education-grid">
+            <article class="glass-card info-card tilt-card">
+              <div class="icon">🎓</div>
+              <h4>Bachelor's Degree — Zagazig University</h4>
+              <p>Computer Science &amp; Physics with practical problem-solving focus.</p>
+            </article>
+            <article class="glass-card info-card tilt-card">
+              <div class="icon">📚</div>
+              <h4>NTI Flutter Training</h4>
+              <p>Applied Flutter workflows, architecture patterns, and deployment basics.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="experience">
+        <div class="container">
+          <h3 class="section-title">Experience</h3>
+          <div class="timeline">
+            <div class="timeline-item glass-card">
+              <h4>Flutter Development</h4>
+              <p>Building robust cross-platform apps with production-minded structure.</p>
+            </div>
+            <div class="timeline-item glass-card">
+              <h4>Bloc / Cubit</h4>
+              <p>Managing scalable state flow using predictable architecture patterns.</p>
+            </div>
+            <div class="timeline-item glass-card">
+              <h4>REST APIs (Dio)</h4>
+              <p>Integrating APIs with clean repositories and structured error handling.</p>
+            </div>
+            <div class="timeline-item glass-card">
+              <h4>Google Maps Integration</h4>
+              <p>Delivering location-aware mobile experiences with optimized interactions.</p>
+            </div>
+            <div class="timeline-item glass-card">
+              <h4>Responsive UI</h4>
+              <p>Designing interfaces that remain polished across screen sizes and states.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="skills">
+        <div class="container">
+          <h3 class="section-title">Skills &amp; Tools</h3>
+          <div class="skills-grid">
+            <div class="skill glass-card">⚡ Flutter</div>
+            <div class="skill glass-card">🎯 Dart</div>
+            <div class="skill glass-card">🌿 Git</div>
+            <div class="skill glass-card">🐙 GitHub</div>
+            <div class="skill glass-card">🔥 Firebase</div>
+            <div class="skill glass-card">🔗 REST API</div>
+            <div class="skill glass-card">💻 C++</div>
+            <div class="skill glass-card">🧼 Clean Code</div>
+            <div class="skill glass-card">🧱 SOLID</div>
+            <div class="skill glass-card">🧠 Problem Solving</div>
+            <div class="skill glass-card">🎨 Figma</div>
+            <div class="skill glass-card">🧩 Bloc</div>
+            <div class="skill glass-card">🧭 Cubit</div>
+            <div class="skill glass-card">📱 Responsive Design</div>
+            <div class="skill glass-card">💾 Shared Preferences</div>
+            <div class="skill glass-card">🏛 OOP</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="projects">
+        <div class="container">
+          <h3 class="section-title">Projects</h3>
+          <div class="projects-grid">
+            <article class="project-card glass-card tilt-card">
+              <div class="project-image-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=1200&q=80"
+                  alt="Restaurant e-commerce app preview"
+                  class="project-image"
+                />
+                <div class="project-overlay"></div>
+              </div>
+              <div class="project-content">
+                <h4>E-Commerce Restaurant App</h4>
+                <p>Food ordering experience with modern UI, cart flow, and API-driven data.</p>
+                <div class="tags">
+                  <span>Flutter</span><span>Dart</span><span>Firebase</span><span>Bloc</span>
+                </div>
+                <div class="project-actions">
+                  <a href="#" class="btn btn-ghost ripple">GitHub</a>
+                  <a href="#" class="btn btn-ghost ripple">Live Demo</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass-card tilt-card">
+              <div class="project-image-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=1200&q=80"
+                  alt="Todo app preview"
+                  class="project-image"
+                />
+                <div class="project-overlay"></div>
+              </div>
+              <div class="project-content">
+                <h4>To-Do App</h4>
+                <p>Task management app built with clean architecture and offline persistence.</p>
+                <div class="tags">
+                  <span>Flutter</span><span>Cubit</span><span>Local Storage</span>
+                </div>
+                <div class="project-actions">
+                  <a href="#" class="btn btn-ghost ripple">GitHub</a>
+                  <a href="#" class="btn btn-ghost ripple">Live Demo</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card glass-card tilt-card">
+              <div class="project-image-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?auto=format&fit=crop&w=1200&q=80"
+                  alt="News and weather app preview"
+                  class="project-image"
+                />
+                <div class="project-overlay"></div>
+              </div>
+              <div class="project-content">
+                <h4>News &amp; Weather App</h4>
+                <p>Combined live news and weather dashboard with fast API responses.</p>
+                <div class="tags">
+                  <span>Dio</span><span>REST API</span><span>Responsive UI</span>
+                </div>
+                <div class="project-actions">
+                  <a href="#" class="btn btn-ghost ripple">GitHub</a>
+                  <a href="#" class="btn btn-ghost ripple">Live Demo</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="testimonials">
+        <div class="container">
+          <h3 class="section-title">Testimonials</h3>
+          <div class="card-grid testimonial-grid">
+            <article class="glass-card testimonial-card">
+              <img
+                src="https://images.unsplash.com/photo-1541534401786-2077eed87a72?auto=format&fit=crop&w=200&q=80"
+                alt="Sarah avatar"
+                class="testimonial-avatar"
+              />
+              <p>
+                "Mohamed delivered a polished Flutter app with clean architecture and fast
+                iteration speed. His ownership mindset stood out from day one."
+              </p>
+              <h4>Sarah Ali</h4>
+              <span>Product Manager</span>
+            </article>
+            <article class="glass-card testimonial-card">
+              <img
+                src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80"
+                alt="Mona avatar"
+                class="testimonial-avatar"
+              />
+              <p>
+                "He translates Figma designs into responsive, production-ready screens while
+                keeping the codebase maintainable and readable."
+              </p>
+              <h4>Mona Ehab</h4>
+              <span>UI/UX Designer</span>
+            </article>
+            <article class="glass-card testimonial-card">
+              <img
+                src="https://images.unsplash.com/photo-1521119989659-a83eee488004?auto=format&fit=crop&w=200&q=80"
+                alt="Omar avatar"
+                class="testimonial-avatar"
+              />
+              <p>
+                "Reliable with APIs, state management, and debugging. Mohamed solves blockers
+                quickly and communicates like a future tech lead."
+              </p>
+              <h4>Omar Nabil</h4>
+              <span>Senior Mobile Developer</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="services">
+        <div class="container">
+          <h3 class="section-title">Services</h3>
+          <div class="card-grid services-grid">
+            <article class="glass-card info-card tilt-card">
+              <div class="icon">📲</div>
+              <h4>Mobile App Development</h4>
+              <p>Cross-platform apps that are scalable, smooth, and maintainable.</p>
+            </article>
+            <article class="glass-card info-card tilt-card">
+              <div class="icon">🧩</div>
+              <h4>UI from Figma</h4>
+              <p>Pixel-accurate implementation with responsive behavior and detail focus.</p>
+            </article>
+            <article class="glass-card info-card tilt-card">
+              <div class="icon">🔌</div>
+              <h4>API Integration</h4>
+              <p>Secure and structured API workflows using Dio and clean data layers.</p>
+            </article>
+            <article class="glass-card info-card tilt-card">
+              <div class="icon">🚀</div>
+              <h4>Performance Optimization</h4>
+              <p>Fast rendering, efficient state handling, and smooth user experience.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section" id="contact">
+      <div class="container footer-content">
+        <h3>Let's Build Something Great</h3>
+        <p>Available for freelance and full-time Flutter opportunities.</p>
+        <div class="social-links">
+          <a href="https://wa.me/201000000000" target="_blank" rel="noreferrer">WhatsApp</a>
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="mailto:mohamed@example.com">Email</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
